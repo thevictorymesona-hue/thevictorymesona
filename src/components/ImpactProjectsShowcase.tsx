@@ -310,8 +310,8 @@ const ImpactProjectsShowcase = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-[#FBB516] hover:underline ml-1"
                     >
-                      <span>Learn More</span>
-                      <ChevronRight className="w-4 h-4" />
+                      {/* <span>Learn More</span> */}
+                      {/* <ChevronRight className="w-4 h-4" /> */}
                     </a>
                   )}
                 </p>

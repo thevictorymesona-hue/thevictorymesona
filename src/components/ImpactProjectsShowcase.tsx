@@ -175,7 +175,7 @@ const ImpactProjectsShowcase = () => {
   }, 0);
 
   return (
-    <div className="relative min-h-screen bg-[#1a1941] p-4 md:p-8 overflow-hidden">
+    <div className="mt-16 relative min-h-screen bg-[#1a1941] p-4 md:p-8 overflow-hidden">
       <motion.div
         className="absolute inset-0 z-0"
         style={{

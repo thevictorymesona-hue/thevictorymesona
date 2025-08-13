@@ -110,7 +110,7 @@ export const ValuePropositionSection: React.FC = () => {
   ];
 
   return (
-    <section className=" md:mx-auto md:px-0 px-4 py-16 md:py-24 bg-[#2B2A6B]">
+    <section className="mt-12 md:mx-auto md:px-0 px-4 py-16 md:py-24 bg-[#2B2A6B]">
       {/* Timeline Dots */}
       <motion.div
         className="flex md:items-center justify-between w-full md:mx-auto mb-12 relative"

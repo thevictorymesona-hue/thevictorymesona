@@ -50,28 +50,28 @@ const NotFoundPage = () => {
       description: "Explore transformative initiatives across continents",
       icon: <Globe className="w-6 h-6" />,
       color: "from-blue-500 to-cyan-500",
-      path: "/projects"
+      path: "/executioneer"
     },
     {
       title: "Expertise & Skills",
       description: "Discover 7+ years of proven business excellence",
       icon: <Target className="w-6 h-6" />,
       color: "from-purple-500 to-violet-500",
-      path: "/expertise"
+      path: "/strategist"
     },
     {
       title: "Growth Strategies",
       description: "Learn about market expansion and business development",
       icon: <TrendingUp className="w-6 h-6" />,
       color: "from-green-500 to-emerald-500",
-      path: "/growth"
+      path: "https://bit.ly/ChatWithTVM"
     },
     {
       title: "Leadership Journey",
       description: "Explore team leadership and mentorship experience",
       icon: <Users className="w-6 h-6" />,
       color: "from-orange-500 to-amber-500",
-      path: "/leadership"
+      path: "/founder"
     }
   ];
 

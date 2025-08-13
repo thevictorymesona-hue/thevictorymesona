@@ -265,6 +265,7 @@ const SubNavbar: React.FC<SubNavbarProps> = ({ backgroundClass = "bg-none" }) =>
                 <div className="pt-4 space-y-3 ">
                   <Link to="/contact">
                     <motion.button
+                       onClick={() => setIsMobileMenuOpen(false)} 
                       whileTap={{ scale: 0.95 }}
                       className="w-full px-6 py-3 my-2 bg-[#FBB516] text-white text-sm font-medium rounded-lg flex items-center justify-center gap-2"
                     >
@@ -274,6 +275,7 @@ const SubNavbar: React.FC<SubNavbarProps> = ({ backgroundClass = "bg-none" }) =>
                   </Link>
                   <Link to="https://bit.ly/ChatWithTVM">
                     <motion.button
+                       onClick={() => setIsMobileMenuOpen(false)} 
                       whileTap={{ scale: 0.95 }}
                       className="border border-white w-full px-6 py-3 bg-[#2B2A6B] text-white text-sm font-medium rounded-lg flex items-center justify-center gap-2"
                     >

@@ -14,68 +14,51 @@ const HomePage = () => {
   return (
     <>
       <Helmet>
-       <meta charSet="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charSet="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <title>Victory Mesona | Africa's Top Business Growth Engineer</title>
-        <meta
-          name="description"
-          content="Victory Mesona is a dynamic business growth engineer with 6+ years experience scaling startups, empowering SMEs, and delivering high-ticket projects globally. She has collaborated with AWS, Google, WEF, Salesforce, and more, raising over $1M in sales revenue."
-        />
-        <meta
-          name="keywords"
-          content="Victory Mesona, business growth, growth engineer, African startups, SME scaling, entrepreneurship, business development, project management, Fortune 500 partnerships, Growth Padi, sales growth, leadership, SDGs"
-        />
-        <meta name="author" content="Victory Mesona" />
+  <title>Victory Mesona | Africa's Top Business Growth Engineer</title>
+  <meta name="description" content="Victory Mesona is a dynamic business growth engineer with 6+ years experience scaling startups, empowering SMEs, and delivering high-ticket projects globally. She has collaborated with AWS, Google, WEF, Salesforce, and more, raising over $1M in sales revenue." />
+  <meta name="keywords" content="Victory Mesona, business growth, growth engineer, African startups, SME scaling, entrepreneurship, business development, project management, Fortune 500 partnerships, Growth Padi, sales growth, leadership, SDGs, African business leader, startup mentor" />
+  <meta name="author" content="Victory Mesona" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://victorymesona.com/" />
 
-        {/* Open Graph */}
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://victorymesona.com/" />
-        <meta
-          property="og:title"
-          content="Victory Mesona | Africa's Top Business Growth Engineer"
-        />
-        <meta
-          property="og:description"
-          content="Scaling startups, empowering SMEs, and delivering high-ticket projects for global organizations. Over $1M in sales revenue raised."
-        />
-        <meta
-          property="og:image"
-          content="https://media.licdn.com/dms/image/v2/D4D03AQHcAW1tISXY6A/profile-displayphoto-shrink_800_800/B4DZSTD3hUHIAc-/0/1737634053496?e=1758153600&v=beta&t=R6I05KkCfoMPuOorgzFzshMlhzGzzkMcxmqHm7CON84"
-        />
-        <meta
-          property="og:image:alt"
-          content="Victory Mesona - Africa's Top Growth Engineer"
-        />
-        <meta property="og:site_name" content="Victory Mesona" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://victorymesona.com/" />
+  <meta property="og:title" content="Victory Mesona | Africa's Top Business Growth Engineer" />
+  <meta property="og:description" content="Scaling startups, empowering SMEs, and delivering high-ticket projects for global organizations. Over $1M in sales revenue raised." />
+  <meta property="og:image" content="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp" />
+  <meta property="og:image:secure_url" content="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Victory Mesona receiving an award for outstanding business growth achievements" />
+  <meta property="og:site_name" content="Victory Mesona" />
+  <meta property="og:locale" content="en_US" />
 
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content="https://victorymesona.com/" />
-        <meta
-          name="twitter:title"
-          content="Victory Mesona | Africa's Top Business Growth Engineer"
-        />
-        <meta
-          name="twitter:description"
-          content="Scaling startups, empowering SMEs, and delivering high-ticket projects for global organizations. Over $1M in sales revenue raised."
-        />
-        <meta
-          name="twitter:image"
-          content="https://victorymesona.com/images/victory-mesona-preview.jpg"
-        />
-        <meta
-          name="twitter:image:alt"
-          content="Victory Mesona - Africa's Top Growth Engineer"
-        />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://victorymesona.com/" />
+  <meta name="twitter:title" content="Victory Mesona | Africa's Top Business Growth Engineer" />
+  <meta name="twitter:description" content="Scaling startups, empowering SMEs, and delivering high-ticket projects for global organizations. Over $1M in sales revenue raised." />
+  <meta name="twitter:image" content="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp" />
+  <meta name="twitter:image:alt" content="Victory Mesona receiving an award for outstanding business growth achievements" />
 
-        {/* SEO Extras */}
-        <link rel="canonical" href="https://victorymesona.com/" />
-        <meta name="robots" content="index, follow" />
-        <meta name="theme-color" content="#ffffff" />
+  <meta property="og:phone_number" content="+2348100819573" /> 
+  <meta property="og:locale" content="en_US" />
 
-        {/* Favicon */}
-        <link rel="icon" href="/favicon.png" type="image/png" />
+  <meta name="theme-color" content="#2B2A6B" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <link rel="preload" as="image" href="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+
       </Helmet>
 
       <div className="relative">

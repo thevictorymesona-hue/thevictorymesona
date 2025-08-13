@@ -243,15 +243,15 @@ const Footer: React.FC = () => {
 
               {/* Copyright */}
               <motion.div
-                className="flex flex-row items-start sm:items-center space-y-2 sm:space-y-0 sm:space-x-4 text-sm text-gray-400"
+                className="flex flex-row items-start sm:items-center space-y-2 sm:space-y-0 sm:space-x-2 text-sm text-gray-400"
                 variants={itemVariants}
               >
-              <span>© {currentYear} Powered By </span>
+              <span>© {currentYear} Powered By</span>
                 <motion.a
                   href="https://softzenith.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-1 text-[#FBB516] hover:text-orange-400 transition-colors duration-300 underline underline-offset-4"
+                  className="md:px-0 px-1 text-[#FBB516] hover:text-orange-400 transition-colors duration-300 underline underline-offset-4"
                   whileHover={{ scale: 1.05 }}
                 >
                  Softzenith

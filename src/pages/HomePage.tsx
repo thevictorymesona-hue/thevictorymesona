@@ -41,7 +41,7 @@ const HomePage = () => {
         />
         <meta
           property="og:image"
-          content="https://victorymesona.com/images/victory-mesona-preview.jpg"
+          content="https://media.licdn.com/dms/image/v2/D4D03AQHcAW1tISXY6A/profile-displayphoto-shrink_800_800/B4DZSTD3hUHIAc-/0/1737634053496?e=1758153600&v=beta&t=R6I05KkCfoMPuOorgzFzshMlhzGzzkMcxmqHm7CON84"
         />
         <meta
           property="og:image:alt"

@@ -60,12 +60,12 @@ const TVMBooksAndCourses = () => {
     <div className="min-h-screen md:mt-24 mt-16 bg-[#2B2A6B] to-blue-50 p-6">
       <div className="max-w-full mx-auto">
         {/* Header */}
-        <div className="text-center mb-12">
+        {/* <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-white mb-4">
             Get Books and Resources from TVM
           </h1>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full"></div>
-        </div>
+        </div> */}
 
         {/* Book Section */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-2 justify-center items-center">

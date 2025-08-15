@@ -44,7 +44,7 @@ const GuideDialog = () => {
               </DialogHeader>
               <div>
                 <img
-                  src="/book_cover.png"
+                  src="/book_cover.webp"
                   alt="Guide Cover"
                   className="w-full h-auto mb-4 rounded-lg shadow-lg"
                   loading="eager"

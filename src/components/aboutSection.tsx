@@ -68,7 +68,7 @@ const AboutSection: React.FC = () => {
                   }}
                 >
                   <img
-                    src="/IMG_1220-1.jpg"
+                    src="/IMG_1220-1.webp"
                     alt="Smiling professional"
                     className="w-full h-full object-cover"
                     style={{

@@ -6,25 +6,25 @@ const roles = [
     id: "strategist",
     title: "Strategist",
     text: "Victory Mesona is a results-driven growth strategist...",
-    image: "/IMG_3677.jpg",
+    image: "/IMG_3677.webp",
   },
   {
     id: "founder",
     title: "Founder/CEO",
     text: "Victory Mesona is the visionary Founder and CEO of Growth Padi...",
-    image: "/VIC-15-crtd.png",
+    image: "/VIC-15-crtd.webp",
   },
   {
     id: "executioneer",
     title: "Project Architect",
     text: "View Past Projects",
-    image: "/IMG-20240710-WA0014.jpg",
+    image: "/IMG-20240710-WA0014.webp",
   },
   {
     id: "catalyst",
     title: "TVM Catalyst",
     text: "Victory's passion for growth is evident in her ability to mentor...",
-    image: "/tvm_1.jpg",
+    image: "/tvm_1.webp",
   },
 ];
 

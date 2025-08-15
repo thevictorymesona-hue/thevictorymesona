@@ -77,7 +77,7 @@ const TVMBooksAndCourses = () => {
               </h2>
             </div>
             <img
-              src="/book_cover.jpg"
+              src="/book_cover.webp"
               alt="Growth From Anywhere Book Cover"
               className="md:hidden block w-full h-auto rounded-lg shadow-lg mb-4"
             />
@@ -126,7 +126,7 @@ const TVMBooksAndCourses = () => {
             </button>
           </div>
           <img
-            src="/book_cover.jpg"
+            src="/book_cover.webp"
             alt="Growth From Anywhere Book Cover"
             className="hidden md:block w-full h-auto rounded-lg shadow-lg"
           />

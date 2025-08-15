@@ -255,7 +255,7 @@ export const CoreCompetencies = () => {
             className="hidden md:block"
           >
             <img
-              src="/tvm_studio_shot.png"
+              src="/tvm_studio_shot.webp"
               alt="Expertise and Recognition"
               className="rounded-2xl scale-x-[-1] shadow-2xl w-full h-auto object-cover"
               style={{

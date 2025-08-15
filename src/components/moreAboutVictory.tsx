@@ -70,7 +70,7 @@ const AboutPage = () => {
                     <div className="text-center">
                       <div className="w-full h-full rounded-2xl bg-white  mx-auto mb-4 flex items-center justify-center">
                         <img
-                          src="/tvm_about.png"
+                          src="/tvm_about.webp"
                           alt=""
                           className="w-full h-full object-cover"
                           style={{

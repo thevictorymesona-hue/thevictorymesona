@@ -53,7 +53,7 @@ export const Awards = () => {
   }, [isHovering]);
 
   return (
-    <div className="bg-[#2B2A6B] md:flex md:flex-row flex-col items-center justify-center min-h-screen p-2 md:mt-0 mt-16 md:p-8">
+    <div className="bg-[#2B2A6B] md:flex md:flex-row flex-col items-center justify-center  p-2 md:mt-0 mt-16 md:p-8">
       {/* Awards and Recognition Section */}
       <div>
         <motion.div
@@ -118,7 +118,7 @@ export const Awards = () => {
             </div>
 
             {/* Award Indicators */}
-            <div className="flex justify-center gap-2 mt-6">
+            <div className="flex justify-center gap-2 mt-6 ">
               {awards.map((_, idx) => (
                 <button
                   key={idx}
@@ -141,7 +141,7 @@ export const Awards = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: "easeOut", delay: 0.6 }}
         whileHover={{ scale: 1.05, rotate: -1 }}
-        className="md:w-1/2 md:h-1/2 md:p-8 mb-4 rounded-lg scale-x-[-1]"
+        className="md:w-1/2 md:h-1/2 md:p-8 mb-4 rounded-lg scale-x-[-1] md:mt-16"
         style={{
           filter:
             "grayscale(1) brightness(1) sepia(1) hue-rotate(210deg) saturate(8)",

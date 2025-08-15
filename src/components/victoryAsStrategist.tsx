@@ -84,7 +84,7 @@ export const VictoryAsStrategist = () => {
         <div className="absolute top-60 right-20 w-96 h-96 bg-orage-500 rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 left-1/3 w-80 h-80 bg-[#2B2A6B] rounded-full blur-3xl"></div>
         <img
-          src="/tvm_strategist.JPG"
+          src="/tvm_strategist.webp"
           className="md:max-w-full md:max-h-full opacity-80"
         ></img>{" "}
       </motion.div>
@@ -120,19 +120,7 @@ export const VictoryAsStrategist = () => {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="mb-8 "
             >
-              {/* <div className="w-32 h-32 mx-auto bg-gradient-to-br from-purple-400 to-blue-600 rounded-full flex items-center justify-center mb-6">
-                <span className="text-4xl font-bold">VM</span>
-              </div> */}
             </motion.div>
-
-            {/* <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
-              className="text-4xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-white via-purple-200 to-blue-200 bg-clip-text text-transparent"
-            >
-             
-            </motion.h1> */}
 
             <motion.div
               initial={{ opacity: 0, scale: 0.8 }}
@@ -161,7 +149,7 @@ export const VictoryAsStrategist = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1.2 }}
             >
-              <Link to="#expertise">
+              <Link to="/contact">
                 <Button
                   onClick={() => {
                     expertiseRef.current?.scrollIntoView({
@@ -269,7 +257,7 @@ export const VictoryAsStrategist = () => {
             >
               <div className="relative">
                 <img
-                  src="/DRC_157.jpg"
+                  src="/DRC_157.webp"
                   alt="Partnership and collaboration"
                   className="rounded-2xl shadow-2xl w-full h-[400px] object-cover scale-x-[-1]"
                   style={{
@@ -419,7 +407,7 @@ export const VictoryAsStrategist = () => {
             >
               <div className="relative">
                 <img
-                  src="/VIC-14-crtd.jpg"
+                  src="/VIC-14-crtd.webp"
                   alt="Business transformation and success"
                   className="rounded-2xl shadow-2xl w-full md:h-[600px] object-cover "
                    style={{

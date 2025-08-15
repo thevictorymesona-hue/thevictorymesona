@@ -251,7 +251,7 @@ const ImpactProjectsShowcase = () => {
             className="hidden md:block"
           >
             <img
-              src="/IMG-20240710-WA0014.jpg"
+              src="/IMG-20240710-WA0014.webp"
               alt="Impact Projects"
               className="rounded-2xl shadow-2xl w-full h-auto object-cover"
               style={{

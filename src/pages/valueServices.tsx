@@ -117,7 +117,7 @@ export const ValueServicesPage: React.FC = () => {
           </div>
           
           <img
-            src="/9T2A1657.jpg"
+            src="/9T2A1657.webp"
             className="md:max-w-xl md:max-h-1/2 scale-x-[-1]"
              style={{
                       filter:

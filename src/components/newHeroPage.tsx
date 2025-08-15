@@ -102,7 +102,7 @@ export const NewHeroPage = () => {
             className="md:h-12 h-8 w-auto"
           /> */}
           <img
-            src="/9T2A1657.jpg"
+            src="/9T2A1657.webp"
             alt="Victory Mesona"
             className=" w-full h-full object-cover object-center opacity-60"
           />

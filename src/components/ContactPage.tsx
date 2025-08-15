@@ -11,18 +11,9 @@ import {
   MapPin,
   Phone,
 } from "lucide-react";
-// import { Button } from "@/components/ui/button";
-// import { Input } from "@/components/ui/input";
-// import { Textarea } from "@/components/ui/textarea";
 
 const ContactPage = () => {
     useScrollToTop(); // Call the hook here
-
-  // const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-  //   e.preventDefault();
-  //   // Handle form submission logic here
-  //   alert("Form submitted! (This is a placeholder)");
-  // };
 
   return (
     <>

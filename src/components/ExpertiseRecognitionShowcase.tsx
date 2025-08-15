@@ -277,7 +277,7 @@ const ExpertiseRecognitionShowcase = () => {
             className="hidden md:block"
           >
             <img
-              src="/tvm_studio_shot.png"
+              src="/tvm_studio_shot.webp"
               alt="Expertise and Recognition"
               className="rounded-2xl shadow-2xl md:max-w-[500px] w-full h-auto object-cover scale-x-[-1]"
               style={{

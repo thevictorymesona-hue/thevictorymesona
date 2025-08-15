@@ -64,7 +64,7 @@ const NotFoundPage = () => {
       description: "Learn about market expansion and business development",
       icon: <TrendingUp className="w-6 h-6" />,
       color: "from-green-500 to-emerald-500",
-      path: "https://bit.ly/ChatWithTVM"
+      path: "/contact"
     },
     {
       title: "Leadership Journey",
@@ -110,7 +110,7 @@ const NotFoundPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
+    <div className="md:mt-24 mt-18 bg-min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
       {/* Floating Background Elements */}
       <div className="absolute inset-0 pointer-events-none">
         {floatingElements.map((element) => (

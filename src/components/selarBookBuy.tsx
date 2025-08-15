@@ -57,12 +57,12 @@ const TVMBooksAndCourses = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#2B2A6B] to-blue-50 p-6">
+    <div className="min-h-screen md:mt-24 mt-16 bg-[#2B2A6B] to-blue-50 p-6">
       <div className="max-w-full mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-white mb-4">
-            Get Books and Courses from TVM
+            Get Books and Resources from TVM
           </h1>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full"></div>
         </div>
@@ -77,7 +77,7 @@ const TVMBooksAndCourses = () => {
               </h2>
             </div>
             <img
-              src="/book_cover.webp"
+              src="/book_cover.jpg"
               alt="Growth From Anywhere Book Cover"
               className="md:hidden block w-full h-auto rounded-lg shadow-lg mb-4"
             />
@@ -126,7 +126,7 @@ const TVMBooksAndCourses = () => {
             </button>
           </div>
           <img
-            src="/book_cover.webp"
+            src="/book_cover.jpg"
             alt="Growth From Anywhere Book Cover"
             className="hidden md:block w-full h-auto rounded-lg shadow-lg"
           />

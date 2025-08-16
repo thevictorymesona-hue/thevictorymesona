@@ -29,7 +29,7 @@ createRoot(document.getElementById("root")!).render(
 
         {/* Open Graph */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://victorymesona.com/" />
+        <meta property="og:url" content="https://www.thevictorymesona.com/" />
         <meta
           property="og:title"
           content="Victory Mesona | Africa's Top Business Growth Engineer"
@@ -40,7 +40,7 @@ createRoot(document.getElementById("root")!).render(
         />
         <meta
           property="og:image"
-          content="https://victorymesona.com/images/victory-mesona-preview.jpg"
+          content="/tvm_awards.webp"
         />
         <meta
           property="og:image:alt"
@@ -50,7 +50,7 @@ createRoot(document.getElementById("root")!).render(
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content="https://victorymesona.com/" />
+        <meta name="twitter:url" content="https://www.thevictorymesona.com/" />
         <meta
           name="twitter:title"
           content="Victory Mesona | Africa's Top Business Growth Engineer"
@@ -61,7 +61,7 @@ createRoot(document.getElementById("root")!).render(
         />
         <meta
           name="twitter:image"
-          content="https://victorymesona.com/images/victory-mesona-preview.jpg"
+          content="/tvm_awards.webp"
         />
         <meta
           name="twitter:image:alt"
@@ -69,15 +69,15 @@ createRoot(document.getElementById("root")!).render(
         />
 
         {/* SEO Extras */}
-        <link rel="canonical" href="https://victorymesona.com/" />
+        <link rel="canonical" href="https://www.thevictorymesona.com/" />
         <meta name="robots" content="index, follow" />
-        <meta name="theme-color" content="#ffffff" />
+        <meta name="theme-color" content="#2B2A6B" />
 
         {/* Favicon */}
         <link rel="icon" href="/favicon.png" type="image/png" />
 </Helmet>
       <NewNavbar />
-      <div className="bg-[#2B2A6B] ">
+      <div className="bg-[#2B2A6B]">
         <SubNavbar />
       </div>
             <GuideDialog />

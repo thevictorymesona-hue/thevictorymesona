@@ -33,7 +33,7 @@ const HomePage = () => {
         />
         <link
           rel="canonical"
-          href="https://victorymesona-portfolio.vercel.app/"
+          href="https://www.thevictorymesona.com/"
         />
 
         <meta http-equiv="Content-Language" content="en" />
@@ -45,7 +45,7 @@ const HomePage = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://victorymesona-portfolio.vercel.app/"
+          content="https://www.thevictorymesona.com/"
         />
         <meta
           property="og:title"
@@ -57,11 +57,11 @@ const HomePage = () => {
         />
         <meta
           property="og:image"
-          content="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp"
+          content="/tvm_awards.webp"
         />
         <meta
           property="og:image:secure_url"
-          content="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp"
+          content="/tvm_awards.webp"
         />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -75,7 +75,7 @@ const HomePage = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:url"
-          content="https://victorymesona-portfolio.vercel.app/"
+          content="https://www.thevictorymesona.com/"
         />
         <meta
           name="twitter:title"
@@ -87,7 +87,7 @@ const HomePage = () => {
         />
         <meta
           name="twitter:image"
-          content="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp"
+          content="/tvm_awards.webp"
         />
         <meta
           name="twitter:image:alt"
@@ -108,7 +108,7 @@ const HomePage = () => {
         <link
           rel="preload"
           as="image"
-          href="https://res.cloudinary.com/dfj3fwa5j/image/upload/v1755099819/tvm_awards_f0q3sw.webp"
+          href="/tvm_awards.webp"
         />
 
         <link rel="icon" href="/favicon.ico" sizes="any" />

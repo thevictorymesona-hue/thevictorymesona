@@ -46,7 +46,7 @@ const AboutPage = () => {
           content="Learn more about Victory Mesona's career, impact, and leadership."
         />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://thevictorymesona.com/aboutTVM" />
+        <meta property="og:url" content="https://www.thevictorymesona.com/aboutTVM" />
       </Helmet>
       
       {/* Main Story Section */}

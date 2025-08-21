@@ -49,7 +49,7 @@ export const ValuePropositionSection: React.FC = () => {
     {
       title: "Scaling 50+ Businesses Across Africa",
       description:
-        'Through <a href="https://growthpadi.com" target="_blank" class="text-[#FBB516] underline">Growth Padi</a>, Victory has helped over 50 African businesses achieve sustainable growth and operational excellence.',
+        'Through <a href="https://thegrowthpadi.com/" target="_blank" class="text-[#FBB516] underline">Growth Padi</a>, Victory has helped over 50 African businesses achieve sustainable growth and operational excellence.',
     },
     {
       title: "Training the Next Generation of Growth Experts",
@@ -64,7 +64,7 @@ export const ValuePropositionSection: React.FC = () => {
     {
       title: "Convener of the Growth Africa Summit",
       description:
-        'Victory brings together top thinkers, doers, and builders through the <a href="https://africagrowthsummit.com" target="_blank" class="text-[#FBB516] underline">Africa Growth Summit</a> to shape the continent’s innovation future.',
+        'Victory brings together top thinkers, doers, and builders through the <a href="https://africagrowthsummit.com" target="_blank" class="text-[#FBB516] underline">Growth Africa Summit</a> to shape the continent’s innovation future.',
     },
   ];
 
@@ -106,7 +106,7 @@ export const ValuePropositionSection: React.FC = () => {
             <h2 className="md:text-4xl text-3xl font-extrabold text-[#FBB516] mb-4">
               TVM - Award Winning Founder/CEO
             </h2>
-            <p className="text-justify text-lg text-gray-300 leading-relaxed">
+            <p className="md:text-justify text-left text-lg text-gray-300 leading-relaxed">
               Victory Mesona is the visionary Founder and CEO of Growth Padi, a
               business growth hub empowering African businesses to scale through
               tailored growth strategies, providing Growth as a Service and
@@ -164,7 +164,7 @@ export const ValuePropositionSection: React.FC = () => {
         <p className="text-lg text-gray-200 mt-8">
           Join the Growth Padi community and let’s transform your vision into
           reality!{' '}
-          <a href="https://growthpadi.com" target="_blank" rel="noopener noreferrer" className="text-[#FBB516] font-bold underline hover:text-yellow-300 transition-colors">
+          <a href="https://thegrowthpadi.com/" target="_blank" rel="noopener noreferrer" className="text-[#FBB516] font-bold underline hover:text-yellow-300 transition-colors">
             Visit Growth Padi
           </a>
         </p>

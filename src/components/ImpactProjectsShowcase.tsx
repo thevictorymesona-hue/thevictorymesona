@@ -41,7 +41,7 @@ const ImpactProjectsShowcase = () => {
     },
     {
       id: 2,
-      link: "https://learninghub.ilo.org/updates/Equipping-Asia-Pacifics-youth-with-entrepreneurial-skills-for-sustainable-growth",
+      // link: "https://learninghub.ilo.org/updates/Equipping-Asia-Pacifics-youth-with-entrepreneurial-skills-for-sustainable-growth",
       title: "Equipping Asia Pacific Youth with Entrepreneurial Skills",
       year: 2023,
       description:
@@ -56,7 +56,6 @@ const ImpactProjectsShowcase = () => {
     },
     {
       id: 3,
-      link: "https://blog.aiesec.org/jobs4youth-a-solution-to-youth-unemployment-in-the-mea-region/",
       title: "Jobs4Youth MEA Regional Youth Speak Forum",
       year: 2019,
       description:
@@ -296,12 +295,25 @@ const ImpactProjectsShowcase = () => {
                 </div>
 
                 {/* Project Title */}
-                <h3 className="text-xl font-bold text-[#FBB516] mb-4 group-hover:text-white transition-colors">
+                <h3 className="text-xl font-bold text-[#FBB516] mb-0 group-hover:text-white transition-colors">
                   {project.title}
                 </h3>
-
+ {/* Project Description */}
+                <p className="text-white text-sm leading-relaxed mb-2">
+                  <span className="inline">{project.description}</span>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-[#FBB516] hover:underline ml-1"
+                    ><span>Learn More</span>
+                      <ChevronRight className="w-4 h-4" />
+                    </a>
+                  )}
+                </p>
                 {/* Project Description */}
-                <p className="text-white text-sm leading-relaxed mb-6">
+                {/* <p className="text-white text-sm leading-relaxed mb-6">
                   <span className="inline">{project.description}</span>
                   {project.link && (
                     <a
@@ -310,11 +322,10 @@ const ImpactProjectsShowcase = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-[#FBB516] hover:underline ml-1"
                     >
-                      {/* <span>Learn More</span> */}
-                      {/* <ChevronRight className="w-4 h-4" /> */}
+                     
                     </a>
                   )}
-                </p>
+                </p> */}
 
                 {/* Impact Metrics */}
                 <div className="space-y-4 mb-6">
@@ -409,7 +420,7 @@ const ImpactProjectsShowcase = () => {
               Join me in building sustainable solutions that transform
               communities and empower the next generation of changemakers.
             </p>
-            <Link to="/contact">
+            <Link to="https://bit.ly/ChatWithTVM">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}

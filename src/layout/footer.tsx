@@ -77,7 +77,7 @@ const Footer: React.FC = () => {
 
   const socialLinks = [
     // { name: "Facebook", href: "https://facebook.com" },
-    { name: "Instagram", href: "https://www.instagram.com/thevictory_mesona" },
+    { name: "Instagram", href: "https://www.instagram.com/thevictorymesona?igsh=MjdoMm14cHU4Y3Y3" },
     { name: "TVM Circle", href: "https://tvmcircle.substack.com/" },
     { name: "LinkedIn", href: "https://www.linkedin.com/in/vicky-m-businessgrowth/" },
     { name: "X", href: "https://x.com/vikitane?s=21" },
@@ -126,8 +126,7 @@ const Footer: React.FC = () => {
                     className="md:text-xl font-medium text-white hover:text-orange-400 transition-colors duration-300 block"
                     whileHover={{ scale: 1.02 }}
                   >
-                    
-                    +234 810 081 9573
+                    +234 810 910 9491
                   </motion.a>
                 </motion.div>
 

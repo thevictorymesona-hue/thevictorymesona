@@ -94,7 +94,7 @@ export const VictoryAsStrategist = () => {
         initial={{ opacity: 0, y: -50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className=" top-0 left-0 right-0 bg-[#FBB516] text-white py-3 px-4 text-center font-bold text-sm md:text-base z-50"
+        className="md:mt-26 mt-18 top-0 left-0 right-0 bg-[#FBB516] text-white py-3 px-4 text-center font-bold text-sm md:text-base z-50"
       >
         <motion.div
           animate={{ scale: [1, 1.05, 1] }}
@@ -112,13 +112,13 @@ export const VictoryAsStrategist = () => {
             initial={{ opacity: 0, y: 50 }}
             animate={isVisible ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 1, delay: 0.2 }}
-            className="text-center mb-16"
+            className="text-center md:mb-16"
           >
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="mb-8 "
+              className="md:mb-8"
             >
             </motion.div>
 
@@ -149,7 +149,7 @@ export const VictoryAsStrategist = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1.2 }}
             >
-              <Link to="/contact">
+              <Link to="https://bit.ly/ChatWithTVM">
                 <Button
                   onClick={() => {
                     expertiseRef.current?.scrollIntoView({
@@ -387,7 +387,7 @@ export const VictoryAsStrategist = () => {
                 potential. Let's build strategies that deliver transformative
                 results today.
               </p>
-              <Link to="/contact">
+              <Link to="https://bit.ly/ChatWithTVM">
                 <Button
                   size="lg"
                   className="bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-orange-600 text-black px-12 py-6 text-xl font-bold rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300"

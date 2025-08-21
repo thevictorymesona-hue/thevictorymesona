@@ -29,7 +29,7 @@ export default function PartnersPage() {
           <h2 className="text-2xl md:text-3xl font-bold text-[#2B2A6B] mb-4">
             Partnership Development, Revenue Growth and Impact
           </h2>
-          <p className="text-black text-base md:text-lg leading-relaxed text-justify md:text-center">
+          <p className="text-black text-base md:text-lg leading-relaxed text-left md:text-center text-wrap">
             Victory is cultivating a robust network of partners and stakeholders across public and private sectors,
             collaborating with prestigious organizations to expertly amplify brand visibility and reputation through
             strategic partnerships and innovative growth campaigns, while using data-driven strategies to transform

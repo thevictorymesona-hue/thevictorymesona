@@ -8,6 +8,7 @@ import { NewHeroPage } from "@/components/newHeroPage";
 import VictoryAsWho from "@/components/VictoryAsWho";
 //import { NewNavbar } from "@/layout/newNavbar";
 import { CoreCompetencies } from "@/components/core_competencies";
+//import BookCTA from "@/components/downloadTvmBook";
 //import SubNavbar from "@/layout/newSubNavbar";
 
 const HomePage = () => {
@@ -142,6 +143,7 @@ const HomePage = () => {
       </section>
 
       <CTASection />
+      {/* <BookCTA /> */}
     </>
   );
 };

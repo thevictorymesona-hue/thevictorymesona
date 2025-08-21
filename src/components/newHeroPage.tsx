@@ -126,7 +126,7 @@ export const NewHeroPage = () => {
             </p>
             <p className="mt-6">
               <a
-                href="contact"
+                href="https://bit.ly/ChatWithTVM"
                 className="inline-block bg-[#FBB516] hover:bg-yellow-500 text-[#2B2A6B] md:text-lg text-xs font-semibold md:px-6 px-4 py-3 rounded-full transition duration-300"
               >
                 Schedule a free clarity call with TVM

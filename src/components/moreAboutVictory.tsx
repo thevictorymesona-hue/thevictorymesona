@@ -142,7 +142,7 @@ const AboutPage = () => {
                   </motion.div>
                 </div>
 
-                <p className="text-white md:leading-relaxed text-lg text-justify">
+                <p className="text-white md:leading-relaxed text-lg md:text-justify">
                   Victory Mesona has worn many hats throughout her career,
                   evolving from a lawyer to one of Africa's top growth
                   engineers. Her journey into business development began
@@ -162,7 +162,7 @@ const AboutPage = () => {
 
               <motion.div variants={itemVariants}>
                 <div className="bg-gradient-to-r from-[#FBB516]/10 to-[#F26B6B]/10 rounded-2xl p-6 border-l-4 border-[#FBB516]">
-                  <p className="text-gray-200 md:leading-relaxed md:text-lg text-justify">
+                  <p className="text-gray-200 md:leading-relaxed md:text-lg md:text-justify">
                     With over 6 years experience, Victory has fast become a
                     dynamic business growth engineer, scaling startups,
                     empowering SMEs, and delivering high-ticket projects for
@@ -178,7 +178,7 @@ const AboutPage = () => {
 
           <motion.div variants={itemVariants}>
             <div className="mt-6 bg-gradient-to-r from-[#FBB516]/10 to-[#F26B6B]/10 rounded-2xl p-6 border-l-4 border-[#FBB516]">
-              <p className="text-gray-200 md:leading-relaxed md:text-lg text-justify">
+              <p className="text-gray-200 md:leading-relaxed md:text-lg md:text-justify">
                 With a proven track record of raising over $1 million in sales
                 revenue and training 20+ business developers, Victory combines
                 strategic leadership with innovative growth strategies to drive

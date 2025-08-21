@@ -7,6 +7,7 @@ import {
   Users,
   DollarSign,
 } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const TVMBooksAndCourses = () => {
   const courses = [
@@ -57,15 +58,103 @@ const TVMBooksAndCourses = () => {
   };
 
   return (
+    <>
+    <head>
+  <title>Books & Courses by Victory Mesona | Growth, Sales & Business Mastery</title>
+  <meta name="description" content="Discover Victory Mesona's transformational book 'Growth From Anywhere' and practical online courses on sales, time management, rejection handling, customer lifetime value, and value-based selling. Boost your career, business, and mindset today." />
+  <meta name="keywords" content="Victory Mesona, Growth From Anywhere, business books, online courses, sales training, time management, handling rejection, customer lifetime value, value-based selling, SME growth, African entrepreneurs, productivity, personal development" />
+  <meta name="author" content="Victory Mesona" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.thevictorymesona.com/download_tvm-book" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.thevictorymesona.com/download_tvm-book" />
+  <meta property="og:title" content="Books & Courses by Victory Mesona | Growth, Sales & Business Mastery" />
+  <meta property="og:description" content="Get 'Growth From Anywhere' and explore powerful courses on time management, sales, rejection handling, and value-based selling with Victory Mesona." />
+  <meta property="og:image" content="/book_cover.jpg" />
+  <meta property="og:image:secure_url" content="https://www.thevictorymesona.com/download_tvm-book" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Victory Mesona - Growth From Anywhere Book & Courses" />
+  <meta property="og:site_name" content="Victory Mesona" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.thevictorymesona.com/download_tvm-book" />
+  <meta name="twitter:title" content="Books & Courses by Victory Mesona | Growth, Sales & Business Mastery" />
+  <meta name="twitter:description" content="Explore 'Growth From Anywhere' and Victory Mesona's practical online courses to master growth, sales, and business resilience." />
+  <meta name="twitter:image" content="/book_cover.jpg" />
+  <meta name="twitter:image:alt" content="Victory Mesona - Growth From Anywhere Book Cover" />
+
+  {/* <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Growth From Anywhere",
+    "image": "https://www.thevictorymesona.com/book_cover.jpg",
+    "description": "Growth From Anywhere by Victory Mesona helps you embrace growth in mindset, business, and career with practical strategies and tools.",
+    "brand": {
+      "@type": "Person",
+      "name": "Victory Mesona"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://selar.com/1hit04",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script> */}
+</head>
+
+ <Helmet>
+        <title>Victory Mesona | Africa's Top Business Growth Engineer</title>
+        <meta
+          name="description"
+          content="Victory Mesona helps scale African startups, empower SMEs, and execute high-ticket projects for global organizations, with $1M+ in sales revenue raised."
+        />
+        <meta
+          name="keywords"
+          content="Victory Mesona, business growth, sales revenue, African startups, SME empowerment, high-ticket projects, global partnerships"
+        />
+        <meta name="author" content="Victory Mesona" />
+        <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+        <link rel="canonical" href="https://www.thevictorymesona.com/" />
+
+        {/* Language & Geo Targeting */}
+        <meta http-equiv="Content-Language" content="en" />
+
+        {/* Open Graph (WhatsApp / Facebook / LinkedIn) */}
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.thevictorymesona.com/" />
+        <meta property="og:title" content="Victory Mesona | Africa's Top Business Growth Engineer" />
+        <meta
+          property="og:description"
+          content="Scaling startups, empowering SMEs, and driving over $1M in sales revenue with global partnerships."
+        />
+        <meta property="og:image" content="/book_cover.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+
+        {/* Twitter (for X previews) */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Victory Mesona | Africa's Top Business Growth Engineer" />
+        <meta
+          name="twitter:description"
+          content="Scaling startups, empowering SMEs, and driving over $1M in sales revenue with global partnerships."
+        />
+        <meta name="twitter:image" content="/book_cover.jpg" />
+      </Helmet>
+
     <div className="min-h-screen md:mt-24 mt-16 bg-[#2B2A6B] to-blue-50 p-6">
       <div className="max-w-full mx-auto">
         {/* Header */}
-        {/* <div className="text-center mb-12">
+         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-white mb-4">
-            Get Books and Resources from TVM
+            Get Books and Courses from TVM
           </h1>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full"></div>
-        </div> */}
+        </div> 
 
         {/* Book Section */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-2 justify-center items-center">
@@ -177,6 +266,7 @@ const TVMBooksAndCourses = () => {
         
       </div>
     </div>
+    </>
   );
 };
 

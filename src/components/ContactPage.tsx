@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
-import { useScrollToTop } from '@/hooks/useScrollToTop';
+import { useScrollToTop } from "@/hooks/useScrollToTop";
 import {
   Mail,
   Send,
@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 const ContactPage = () => {
-    useScrollToTop(); // Call the hook here
+  useScrollToTop(); // Call the hook here
 
   return (
     <>
@@ -34,16 +34,17 @@ const ContactPage = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12 md:mb-16"
           >
-            <div className="md:mt-0 mt-6 inline-flex items-center gap-2 bg-[#FBB516] text-white rounded-full px-6 py-2 mb-6 font-medium text-sm md:text-base shadow-lg hover:bg-[#2B2A6B] transition-colors">
+            <div className="md:mt-12 mt-8 inline-flex items-center gap-2 bg-[#FBB516] text-white rounded-full px-6 py-2 mb-6 font-medium text-sm md:text-base shadow-lg hover:bg-[#2B2A6B] transition-colors">
               <Send size={18} />
               <span>Let's Connect</span>
             </div>
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-4">
-              Get In Touch
+              Book Victory to Speak
             </h1>
+
             <p className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto">
-              Have a project in mind, a question, or just want to say hello? I'd
-              love to hear from you.
+              I’d love to speak at your event and create moments your audience
+              will remember!
             </p>
           </motion.div>
 
@@ -61,24 +62,30 @@ const ContactPage = () => {
               </h2>
 
               {/* Embedded Google Form */}
-             <div style={{ position: "relative", width: "100%", paddingTop: "500%" }}>
-  <iframe
-    src="https://docs.google.com/forms/d/e/1FAIpQLSey807_khfKGneVHxnWwhs-vHgoZCRrZGAf1UUJzuEtKMADew/viewform?embedded=true"
-    style={{
-      position: "absolute",
-      top: 0,
-      left: 0,
-      width: "100%",
-      height: "100%",
-      border: 0,
-    }}
-    frameBorder="0"
-    marginHeight={0}
-    marginWidth={0}
-  >
-    Loading…
-  </iframe>
-</div>
+              <div
+                style={{
+                  position: "relative",
+                  width: "100%",
+                  paddingTop: "500%",
+                }}
+              >
+                <iframe
+                  src="https://docs.google.com/forms/d/e/1FAIpQLSey807_khfKGneVHxnWwhs-vHgoZCRrZGAf1UUJzuEtKMADew/viewform?embedded=true"
+                  style={{
+                    position: "absolute",
+                    top: 0,
+                    left: 0,
+                    width: "100%",
+                    height: "100%",
+                    border: 0,
+                  }}
+                  frameBorder="0"
+                  marginHeight={0}
+                  marginWidth={0}
+                >
+                  Loading…
+                </iframe>
+              </div>
             </motion.div>
 
             {/* Contact Information */}
@@ -104,7 +111,7 @@ const ContactPage = () => {
                   </a>
                   <div className="flex items-center">
                     <Phone className="w-6 h-6 text-[#FBB516] mr-3 hover:text-[#2B2A6B] transition-colors" />
-                    <span className="text-slate-600">(+234) 810 081 9573</span>
+                    <span className="text-slate-600">(+234) 810 910 9491</span>
                   </div>
                   <div className="flex items-center ">
                     <MapPin className="w-6 h-6 text-[#FBB516] mr-3 hover:text-[#2B2A6B] transition-colors" />

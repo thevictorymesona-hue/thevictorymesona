@@ -109,7 +109,7 @@ const AboutSection: React.FC = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl text-justify"
+                className="text-gray-300 text-base md:text-lg leading-relaxed  md:text-justify"
               >Victory Mesona has worn many hats throughout her career, evolving from a lawyer to one of  Africa’s top growth engineers. Her journey into business development began unexpectedly during her law studies, where she discovered her passion through volunteering. Her impact was immediate and profound, setting the foundation for a career defined by growth and transformation. Currently she holds a Masters in Entrepreneurship as well as multiple certifications from MCKinsey, Google, LinkedIn etc       
               </motion.p>
 

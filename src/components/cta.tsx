@@ -11,7 +11,7 @@ const CTASection: React.FC = () => {
               Partner with Victory to unlock your organization’s growth potential. Let’s build strategies that deliver transformative results today!
             </h2>
             <div className="flex flex-wrap justify-center items-center md:gap-4 gap-2">
-              <Link to="/contact">
+              <Link to="https://bit.ly/ChatWithTVM">
                 <button className=" flex text-center justify-center items-center hover:bg-white bg-white text-[#2B2A6B] hover:text-[#FBB516] font-bold md:py-4 py-2 md:px-6 px-4 rounded-full transition duration-300 ease-in-out transform hover:scale-105 shadow-lg border-white border">
                 <MessageCircle className="w-4 h-4 mr-2" />
                   Send a message

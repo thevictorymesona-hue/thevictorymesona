@@ -37,16 +37,17 @@ const GuideDialog = () => {
               className="bg-white text-[#2B2A6B] rounded-lg p-6"
             >
               <DialogHeader>
-                <DialogTitle>Download a Free Guide</DialogTitle>
-                <DialogDescription>
-                  Launching Your Business: A practical guide to get started right.
+                <DialogTitle className="text-center">Welcome!</DialogTitle>
+                <DialogDescription className="text-center">         
+                  Get your free guide on launching your business, along with
+                  many more growth strategies and insights. 
                 </DialogDescription>
               </DialogHeader>
               <div>
                 <img
                   src="/book_cover.webp"
                   alt="Guide Cover"
-                  className="w-full h-auto mb-4 rounded-lg shadow-lg"
+                  className="md:mt-2 w-full h-auto mb-4 rounded-lg shadow-lg"
                   loading="eager"
                 />
               </div>

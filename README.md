@@ -1,12 +1,13 @@
-Victory Mesona Portfolio
+# Victory Mesona Portfolio
 
-Live Site: https://victorymesona-portfolio.vercel.app/
+## Live Site: https://thevictorymesona.com/
 
 A modern portfolio website showcasing the leadership, strategic expertise, and impact-driven projects of Victory Mesona.
 Overview
 
 This React + TypeScript site, built with Vite, serves as an interactive portfolio for Victory Mesona—a seasoned business strategist, impact innovator, and project leader. The website highlights key strengths, accomplishments, awards, services, and testimonials in a streamlined, responsive interface.
-Features
+
+## Features
 
     Fully responsive across devices using Tailwind CSS.
 
@@ -28,39 +29,40 @@ Features
 
         Resources like books/courses
 
-Tech Stack
-Category	Technologies / Tools
-Framework	React (TypeScript)
-UI Styling	Tailwind CSS
-Animations	Framer Motion
-SEO	react-helmet-async
-Routing	React Router v6
-Build Tool	Vite
-Hosting	Vercel
-Getting Started
+## Tech Stack
+- Category	Technologies / Tools
+- Framework	React (TypeScript)
+- UI Styling	Tailwind CSS
+- Animations	Framer Motion
+- SEO	react-helmet-async
+- Routing	React Router v6
+- Build Tool	Vite
+- Hosting	Vercel
 
-    Clone the repo:
+## Getting Started
 
-git clone https://github.com/<username>/victorymesona-portfolio.git
-cd victorymesona-portfolio
+### Clone the repo:
 
-Install dependencies:
+git clone https://github.com/thevictorymesona-hue/thevictorymesona.git
+cd thevictorymesona
 
-npm install
+#### Install dependencies:
 
-Run the development server:
+- npm install
 
-npm run dev
+#### Run the development server:
+
+- npm run dev
 
 Open http://localhost:5173 in your browser to view.
 
-Build for production:
+#### Build for production:
 
-    npm run build
+- npm run build
 
-    Deploy builds using npm run serve or push to Vercel.
+#### Deploy builds using npm run serve or push to Vercel.
 
-Project Structure
+### Project Structure
 
 The project follows this structure:
 
@@ -72,7 +74,7 @@ The project follows this structure:
 ├── App.tsx                # Route definitions with `react-router`
 └── main.tsx               # App entry point wrapped with HelmetProvider
 
-SEO & Social Previews
+### SEO & Social Previews
 
 The site is set up to support unique page-level meta tags using react-helmet-async, with key defaults such as:
 
@@ -82,7 +84,7 @@ The site is set up to support unique page-level meta tags using react-helmet-asy
 
     Open Graph & Twitter Metadata: Optimized for a rich presence across social and sharing platforms.
 
-Tips & Suggestions
+#### Tips & Suggestions
 
     Add Structured Data (JSON-LD): Enhance discoverability via person schema and portfolio rich snippets.
 
@@ -92,13 +94,13 @@ Tips & Suggestions
 
     Add Contact Interactions: Consider embedding a contact form or CTA links for streamlined outreach.
 
-License
+## License
 
 This project is licensed under the MIT License — see the LICENSE file for details.
 Acknowledgments
 
-    Built with React, Vite, Tailwind CSS, and Framer Motion.
+- Built with React, Vite, Tailwind CSS, and Framer Motion.
 
-    Hosted effortlessly on Vercel.
+- Hosted effortlessly on Vercel.
 
-    Designed to spotlight the dynamic leadership and impact-driven journey of Victory Mesona.
+- Designed to spotlight the dynamic leadership and impact-driven journey of Victory Mesona.
